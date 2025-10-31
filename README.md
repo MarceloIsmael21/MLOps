@@ -57,7 +57,9 @@ git commit -m "Configura remoto DVC (Google Drive)"
 ```bash
 # Coloca tu archivo en data/raw/dataset.csv
 dvc add data/raw/dataset.csv
+dvc add data/raw/bike_sharing_original.csv
 git add data/raw/dataset.csv.dvc
+git add data/raw/bike_sharing_original.csv
 git commit -m "Track dataset con DVC (v1)"
 dvc push     # sube los binarios a Drive
 git push     # sube metadatos/código a GitHub
